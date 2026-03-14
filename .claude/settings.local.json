@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/tailwind.config.js\":*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/components/RoomCard.jsx\":*)",
+      "Bash(python -c:*)",
+      "Bash(printf:*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/pages/RoomDetails.jsx\":*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/pages/Login.jsx\":*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/pages/AddRoom.jsx\":*)",
+      "Bash(echo:*)",
+      "Bash(python3 -c:*)",
+      "Bash(node -e \":*)"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\arvin\\Desktop\\stayNearMe"
+    ]
+  }
+}

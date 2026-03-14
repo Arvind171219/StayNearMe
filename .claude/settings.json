@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/tmp/_g.js:*)",
+      "Bash(node /tmp/_g.js:*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/pages/RoomDetails.jsx\":*)",
+      "Bash(\"c:/Users/arvin/Desktop/stayNearMe/frontend/src/pages/AddRoom.jsx\":*)",
+      "Bash(node:*)",
+      "Bash(TMPDIR=\"C:/Users/arvin/AppData/Local/Temp\":*)",
+      "Bash(mvn compile -q)",
+      "Bash(curl -s http://localhost:8080/api/rooms)",
+      "Bash(mysql -u root -proot -e \"SELECT COUNT\\(*\\) as room_count FROM staynearme.rooms; SELECT COUNT\\(*\\) as user_count FROM staynearme.users; SELECT status, COUNT\\(*\\) as cnt FROM staynearme.rooms GROUP BY status;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -proot -e \"SELECT COUNT\\(*\\) as room_count FROM staynearme.rooms; SELECT COUNT\\(*\\) as user_count FROM staynearme.users;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.4/bin/mysql.exe\" -u root -proot -e \"SELECT COUNT\\(*\\) as room_count FROM staynearme.rooms; SELECT COUNT\\(*\\) as user_count FROM staynearme.users;\")",
+      "Bash(where.exe mysql)",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -proot -e \"SELECT id, title, status, available_rooms FROM staynearme.rooms;\")",
+      "Bash(\"/c/Program Files/MySQL/MySQL Server 8.0/bin/mysql.exe\" -u root -proot -e \"UPDATE staynearme.rooms SET available_rooms = 1 WHERE available_rooms IS NULL; SELECT id, title, status, available_rooms FROM staynearme.rooms;\")"
+    ],
+    "additionalDirectories": [
+      "\\tmp"
+    ]
+  }
+}
